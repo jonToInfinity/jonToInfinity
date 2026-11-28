@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+# Jonathan Glenn
+
+I'm a repair technician and physics student in the Cleveland area,
+currently preparing for the CompTIA Security+ exam. I troubleshoot and repair 
+PC hardware at work and am building hands-on skills in Windows
+event log analysis and endpoint security.
+
 <!--
 **jonToInfinity/jonToInfinity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
